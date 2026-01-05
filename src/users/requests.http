@@ -1,0 +1,38 @@
+### Create a new user
+POST http://localhost:3000/auth/signin
+content-type: application/json
+
+{
+  "email": "test@abc.com",
+  "password": "1234"
+}
+
+### Find a particular user with a given ID
+GET http://localhost:3000/auth/2
+
+### Find all users with a given email
+GET http://localhost:3000/auth
+
+### Delete a user given id
+DELETE http://localhost:3000/auth/6
+
+### Update a user
+PATCH http://localhost:3000/auth/4
+content-type: application/json
+
+{
+  "password": "aaaaa"
+}
+
+
+### SET A COLOR
+GET http://localhost:3000/auth/colors/red
+
+### GET A COLOR
+GET http://localhost:3000/auth/colors
+
+### GET A User
+GET http://localhost:3000/auth/whoami
+
+### SIGN OUT User
+GET http://localhost:3000/auth/signout
